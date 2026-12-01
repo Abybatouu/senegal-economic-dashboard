@@ -1,0 +1,8 @@
+id_indicateur,code_indicateur,nom_indicateur
+1,FP.CPI.TOTL.ZG,Inflation (%)
+2,FS.AST.PRVT.GD.ZS,Crédit au secteur privé (% du PIB)
+3,NE.EXP.GNFS.ZS,Exportations (% du PIB)
+4,NY.GDP.MKTP.KD.ZG,Croissance du PIB (%)
+5,NY.GDP.PCAP.CD,PIB par habitant (USD)
+6,SL.UEM.TOTL.ZS,Chômage (%)
+7,SP.POP.TOTL,Population

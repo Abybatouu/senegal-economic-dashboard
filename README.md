@@ -82,7 +82,7 @@ python src/transformation.py    # modèle en étoile -> data/final/*.csv
 
 - [x] Collecte des données (API Banque mondiale)
 - [x] Ingestion dans la zone brute (DuckDB)
-- [ ] Nettoyage et modèle en étoile
+- [x] Nettoyage et modèle en étoile
 - [ ] Tableau de bord Power BI
 - [ ] Capture d'écran du tableau de bord
 
